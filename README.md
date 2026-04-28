@@ -1,0 +1,1 @@
+# sosu-divide-6grade-1
